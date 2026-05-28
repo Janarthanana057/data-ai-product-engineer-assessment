@@ -1,2 +1,2 @@
 temperature,windspeed,winddirection,weathercode,is_day,time,hot_weather
-30.5,11.2,180,95,0,2026-05-27T17:45,False
+38.6,11.9,288,0,1,2026-05-28T06:30,True
